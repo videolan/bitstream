@@ -50,6 +50,9 @@ extern "C"
 #define SDT_TABLE_ID_OTHER      0x46
 #define SDT_HEADER_SIZE         (PSI_HEADER_SIZE_SYNTAX1 + 3)
 #define SDT_SERVICE_SIZE        5
+#define SDT_MAX_LENGTH          (PSI_MAX_SIZE + PSI_HEADER_SIZE - \
+                                 SDT_HEADER_SIZE - PSI_CRC_SIZE)
+#define SDTN_MAX_DESCLENGTH     (SDT_MAX_LENGTH - SDT_SERVICE_SIZE)
 
 #define sdt_set_tsid psi_set_tableidext
 #define sdt_get_tsid psi_get_tableidext
